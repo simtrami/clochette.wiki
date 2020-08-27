@@ -88,7 +88,7 @@ Then, import the .ovpn file you generated using the installer for this PC and tr
 openvpn --config remotepcname.ovpn
 ```
 
-> Make sure **remotepcname** matches the name you gave the installer for generation the configuration for your remote PC.
+> Make sure **remotepcname** matches the name you gave the installer for generating the configuration for your remote PC.
 
 > Don't be shy to use sudo privileges if it asks for it.
 
