@@ -8,11 +8,12 @@ _This page is a work in progress._
     1. [Setting up a VPN (OpenVPN)](#3i-setting-up-a-vpn-openvpn)
         1. [Using an installer](#3ia-using-an-installer)
         2. [Testing the installation](#3ib-testing-the-installation)
-    2. [Configuring the remote PC](#3ii-configuring-the-remote-pc)
+    2. [Configuring the VPN on the remote PC](#3ii-configuring-the-vpn-on-the-remote-pc)
         1. [Choosing the right device](#3iia-choosing-the-right-device)
         2. [Importing the VPN configuration](#3iib-importing-the-vpn-configuration)
         3. [Giving the remote PC a fixed IP](#3iic-giving-the-remote-pc-a-fixed-ip)
-        4. [Forwarding the app's commands to the printer](#3iid-forwarding-the-apps-commands-to-the-printer)
+        4. [Connecting to the VPN on system startup](#3iid-connecting-to-the-vpn-on-system-startup)
+    3. [Forwarding the app's commands to the printer](#3iii-forwarding-the-apps-commands-to-the-printer)
 
 ## 1. Choosing a printer and a cash drawer
 
@@ -66,7 +67,7 @@ They can communicate securely and directly.
 This is mandatory for sending commands to the printer.
 Now we have to elaborate a way for the server to send data to the printer via a proxy PC to which it is USB connected.
 
-### 3.ii. Configuring the remote PC
+### 3.ii. Configuring the VPN on the remote PC
 
 #### 3.ii.a. Choosing the right device
 
@@ -88,7 +89,7 @@ openvpn --config remotepcname.ovpn
 
 > Don't be shy to use sudo privileges if it asks for it.
 
-> If things don't go as planned, you can try to troubleshoot the connection with the help written above in [3.i.b.](#).
+> If things don't go as planned, you can try to troubleshoot the connection with the help written above in [3.i.b.](#3ib-testing-the-installation).
 
 #### 3.ii.c. Giving the remote PC a fixed IP
 
@@ -115,7 +116,16 @@ If you see your IP corresponds to the one given (`10.8.0.100` here), congrats, h
 
 > You can see your IP on the VPN in the client's logs or using your favourite network manager, like `ip`: `ip a`.
 
-#### 3.ii.d. Forwarding the app's commands to the printer
+#### 3.ii.d. Connecting to the VPN on system startup
+
+According to OpenVPN's community resources ([here](https://openvpn.net/community-resources/configuring-openvpn-to-run-automatically-on-system-startup/)), simply put your client's configuration file in the `/etc/openvpn` directory and change it's file extension from `.ovpn` to `.conf`.
+Also, make sure the service is enabled and will be launched on startup.
+
+```sh
+sudo systemctl enable openvpn
+```
+
+### 3.iii. Forwarding the app's commands to the printer
 
 Now is the tricky part (yeah, everything should have been nice and smooth until there, sorry if it didn't 🤷), we'll setup a script that will transfer the packets sent by the app on a certain port on the remote PC, to the printer via the USB interface it's connected to.
 For doing that we will use the `socat` ([SOcket CAT](https://linux.die.net/man/1/socat)) utility.
