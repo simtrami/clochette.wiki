@@ -14,7 +14,7 @@ _This page is a work in progress._
         3. [Giving the remote PC a fixed IP](#3iic-giving-the-remote-pc-a-fixed-ip)
         4. [Forwarding the app's commands to the printer](#3iid-forwarding-the-apps-commands-to-the-printer)
 
-## 1. Choosing a printer and cash drawer
+## 1. Choosing a printer and a cash drawer
 
 > WIP
 
