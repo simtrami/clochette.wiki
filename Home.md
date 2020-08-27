@@ -2,15 +2,15 @@
 
 _This page is a work in progress._
 
-1. [Choosing a printer and cash drawer](#1-choosing-a-printer-and-a-cash-drawer)
+1. [Choosing a printer and a cash drawer](#1-choosing-a-printer-and-a-cash-drawer)
 2. [Setting up the connection locally](#2-setting-up-the-connection-locally)
-3. [Setting up the connection through the Internet](#3-setting-up-the_connection-through-the-internet)
+3. [Setting up the connection through the Internet](#3-setting-up-the-connection-through-the-internet)
     1. [Setting up a VPN (OpenVPN)](#3i-setting-up-a-vpn-openvpn)
         1. [Using an installer](#3ia-using-an-installer)
         2. [Testing the installation](#3ib-testing-the-installation)
     2. [Configuring the remote PC](#3ii-configuring-the-remote-pc)
         1. [Choosing the right device](#3iia-choosing-the-right-device)
-        2. [Importing the VPN configuration](#3iib-importingt-the-vpn-configuration)
+        2. [Importing the VPN configuration](#3iib-importing-the-vpn-configuration)
         3. [Giving the remote PC a fixed IP](#3iic-giving-the-remote-pc-a-fixed-ip)
         4. [Forwarding the app's commands to the printer](#3iid-forwarding-the-apps-commands-to-the-printer)
 
