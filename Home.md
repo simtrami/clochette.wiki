@@ -28,11 +28,9 @@ _This page is a work in progress._
 The goal is to setup a network infrastructure connecting the web server to the ticket printer using a proxy remote PC connected on a virtual LAN served by a VPN installed on the server.
 The remote PC will use a utility called **socat** for forwarding the printing commands sent by the server to the PC's USB interface corresponding to the printer.
 
-![Network diagram](https://imgur.com/rKLYJeV.png)
+![Network diagram](https://camo.githubusercontent.com/1512efbc5ea390c3c34588eed36258ed917994c7/68747470733a2f2f696d6775722e636f6d2f724b4c594a65562e706e67)
 
 ### 3.i. Setting up a VPN (OpenVPN)
-
-> WIP
 
 #### 3.i.a. Using an installer
 
@@ -42,7 +40,7 @@ On your server, install this solution by [@Nyr](https://github.com/Nyr): [Nyr/op
 wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 ```
 
-Unless you ran it with the root user (which you shouldn't), it should fail telling you it must be ran with sudo privileges.
+Unless you ran it with the root user (which you shouldn't), it should fail telling you it must be run with sudo privileges.
 
 Add execution rights to the file and run it.
 
