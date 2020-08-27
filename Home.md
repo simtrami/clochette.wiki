@@ -25,6 +25,11 @@ _This page is a work in progress._
 
 ## 3. Setting up the connection through the Internet
 
+The goal is to setup a network infrastructure connecting the web server to the ticket printer using a proxy remote PC connected on a virtual LAN served by a VPN installed on the server.
+The remote PC will use a utility called **socat** for forwarding the printing commands sent by the server to the PC's USB interface corresponding to the printer.
+
+![Network diagram](https://imgur.com/rKLYJeV.png)
+
 ### 3.i. Setting up a VPN (OpenVPN)
 
 > WIP
