@@ -169,8 +169,8 @@ case "$1" in
         then
             echo "Process already started"
         else
-            /usr/bin/socat -u TCP-LISTEN:8888,fork,reuseaddr,bind=10.8.0.1 OPEN:/dev/usb/lp0 &
-            echo "Started 'socat -u TCP-LISTEN:8888,fork,reuseaddr,bind=10.8.0.1 OPEN:/dev/usb/lp0' in the background"
+            /usr/bin/socat -u TCP-LISTEN:8888,fork,reuseaddr,bind=10.8.0.100 OPEN:/dev/usb/lp0 &
+            echo "Started 'socat -u TCP-LISTEN:8888,fork,reuseaddr,bind=10.8.0.100 OPEN:/dev/usb/lp0' in the background"
         fi
         ;;
     stop)
